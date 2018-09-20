@@ -3,13 +3,7 @@
 Intro here....
 
 # Folder Structure
-* Surface
+* Top Side
   * Vehicle Controller
-    * Main Screen
-      * Camera
-        * Heads Up Display
-      * Alerts
-      * Status
-    * Comm's
 
-* Undersea
+* SubSea
